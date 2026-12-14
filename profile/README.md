@@ -7,5 +7,5 @@ We build and operate products, systems and agent skills.
 | # | Project | Description |
 | :-- | :-- | :-- |
 | 01 | [**Toki**](https://github.com/BuildBias/toki) | Token-efficient Claude Code plugin |
-| 02 | [**Puddle**](https://puddle.rip) | Team insights for Claude Code and Codex |
+| 02 | [**Puddle**](https://github.com/Bastaff/puddle) | Team insights for Claude Code and Codex |
 | 03 | [**Headroom**](https://github.com/BuildBias/headroom) | Mac resource headroom for parallel coding agents |
